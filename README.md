@@ -9,14 +9,15 @@ I'm looking for a **six-month internship in NLP, AI or Data Science starting in 
 ## Selected projects
 
 | Project | Description |
-| --- | --- |
-| Financial AI Agent (in progress) | AI agent for financial report analysis. |
-| Hybrid and multilingual retrieval for RAG | Experimental comparison of sparse, dense and hybrid retrieval, cross-encoder reranking and their impact on LLM-generated answers on scientific literature. |
-| French source detection | CamemBERT fine-tuning and active learning for source detection in French parliamentary debates. |
-| Aspect-based sentiment analysis | Aspect extraction from Russian reviews using syntactic patterns and distributional representations. |
-| FastAPI Project | API development with Python and FastAPI. |
-| PanneauxRama | Collaborative web application for phonological comparison; exploratory OCR and IPA post-processing of multilingual linguistic resources. |
-| Dictation analysis | Collaborative web platform for alignment and linguistic error analysis of French dictations. |
+|---|---|
+| **Financial AI Agent** | AI agent for financial report analysis. *Work in progress.* |
+| [Hybrid and Cross-lingual Retrieval for Scientific RAG](https://github.com/catherine-leon/adaptive-rag-scientific-qa) | Experimental comparison of retrieval methods, reranking and chunking strategies, followed by grounded question answering with Qwen2.5-7B-Instruct. Evaluation of 1,800 generated answers on QASPER. Dense retrieval improved Answer-F1 from 0.131 (closed-book) to **0.456**, with no significant advantage from hybrid retrieval and reranking. |
+| [French Source-Reference Detection with CamemBERT](https://github.com/catherine-leon/french-source-detection-camembert) | Sentence-level classification of source references in French parliamentary debates. CamemBERT fine-tuning, threshold optimization and comparison of random, uncertainty and diversity-based active learning strategies. **Test F1 of 0.976 with only 50% of the labeled training data.** |
+| [Aspect-Based Sentiment Analysis](https://github.com/catherine-leon/Automatic-Aspect-Extraction-for-Russian-Aspect-Based-Sentiment-Analysis) | Master's thesis on automatic aspect extraction from Russian restaurant reviews with limited aspect-level annotation. Comparison of linguistic rules, dependency parsing, Word2Vec, FastText, classical ML and RuBERT. **F1 of 0.711 for aspect category classification.** |
+| [French Language Quiz](https://github.com/catherine-leon/fastapi-language-quiz) | Interactive language-learning application with dynamic quiz generation by proficiency level and linguistic category, answer explanations and question bank management. Python, FastAPI, Pydantic and JavaScript. |
+| **PanneauxRama** | Collaborative web application for comparing phonological systems across 104 languages, designed to support French language teaching. Combines multilingual data extraction, OCR, IPA post-processing and interactive visualization of phonological similarities and differences. | 
+| [NLP-Assisted Dictation Analysis Platform](https://github.com/catherine-leon/nlp-dictation-analysis-platform) | Collaborative educational platform for automatic analysis of French dictations using Stanza, morphological analysis, token alignment, rule-based error classification and OCR. Python, PHP and MySQL. |
+
 
 ## Research experience
 
