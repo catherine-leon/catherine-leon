@@ -18,21 +18,12 @@ I'm looking for a **six-month internship in NLP, AI or Data Science starting in 
 | [PanneauxRama](https://github.com/catherine-leon/PanneauxRama) | Collaborative web application for comparing phonological systems across 104 languages, designed to support French language teaching. Combines multilingual data extraction, OCR, IPA post-processing and interactive visualization of phonological similarities and differences. | 
 | [NLP-Assisted Dictation Analysis Platform](https://github.com/catherine-leon/nlp-dictation-analysis-platform) | Collaborative educational platform for automatic analysis of French dictations using Stanza, morphological analysis, token alignment, rule-based error classification and OCR. Python, PHP and MySQL. |
 
-
-## Research experience
-
-**GETALP, Laboratoire d'Informatique de Grenoble (LIG)** — Automatic assessment of second-language oral proficiency, including speech processing, pause analysis and lexical indicators.
-
 ## Technical skills
 
 - **Programming:** Python, Java, SQL, Bash
 - **Machine learning & NLP:** PyTorch, Hugging Face Transformers, scikit-learn, spaCy, Stanza, NLTK
 - **LLMs & retrieval:** RAG, BM25, FAISS, sentence-transformers, cross-encoder reranking, model evaluation
 - **Speech & data:** WhisperX, WebMAUS, Praat, pandas, NumPy, Git
-
-## Languages
-
-Russian (native) · English (C2) · French (C1) · German (B1)
 
 ## Interests
 
